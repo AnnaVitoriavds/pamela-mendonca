@@ -1,0 +1,30 @@
+{
+  "name": "pamela-site",
+  "version": "1.0.0",
+  "description": "Projeto estático (HTML, CSS e JavaScript), sem dependências de build.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AnnaVitoriavds/pamela-mendonca.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AnnaVitoriavds/pamela-mendonca/issues"
+  },
+  "homepage": "https://github.com/AnnaVitoriavds/pamela-mendonca#readme",
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}
